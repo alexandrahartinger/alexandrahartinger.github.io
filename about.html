@@ -31,6 +31,19 @@
     .experience .education-title{font-size:clamp(2rem,3.6vw,3.2rem);margin:42px 0 23px}
     .experience-entry:last-child{padding-bottom:0}
     @media(max-width:700px){.experience{padding:44px 0}.experience h2{margin-bottom:24px}.experience-entry{padding:18px 0 20px}.experience-heading{gap:6px 14px}.experience .education-title{margin:30px 0 20px}}
+
+    /* Photo contact footer */
+    .photo-contact{position:relative;isolation:isolate;overflow:hidden;margin:clamp(32px,5vw,64px) 0 0;background:var(--ink);color:var(--paper)}
+    .photo-contact>img{width:100%;height:auto;display:block;aspect-ratio:2048/1063;object-fit:cover}
+    .photo-contact::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(20,34,27,.68) 0%,rgba(20,34,27,.30) 25%,transparent 56%),linear-gradient(0deg,rgba(20,34,27,.24),transparent 40%)}
+    .photo-contact-content{position:absolute;z-index:1;bottom:clamp(24px,4vw,62px);left:clamp(24px,4vw,62px);right:24px;max-width:fit-content}
+    .photo-contact h2{font-size:clamp(2.1rem,4vw,4rem);font-weight:700;letter-spacing:-.065em;line-height:1.08;margin:0 0 18px;color:#fff}
+    .photo-contact-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
+    .photo-contact-button{display:inline-flex;align-items:center;gap:22px;background:var(--paper);color:var(--ink);padding:12px 20px;font-size:.9rem;font-weight:800;transition:background .2s,color .2s}
+    .photo-contact-button:hover{background:var(--green);color:#fff}
+    .photo-contact-link{display:inline-block;color:#fff;font-weight:750;font-size:.9rem;border-bottom:1px solid currentColor;padding-bottom:2px}
+    .photo-contact a:focus-visible{outline:2px solid #fff;outline-offset:5px}
+    @media(max-width:700px){.photo-contact>img{aspect-ratio:4/3;object-position:50% 50%}.photo-contact::after{background:linear-gradient(0deg,rgba(20,34,27,.83),rgba(20,34,27,.34) 28%,transparent 57%)}.photo-contact-content{bottom:18px;left:18px;right:18px}.photo-contact h2{font-size:1.65rem;margin-bottom:10px}.photo-contact-button{padding:9px 13px;gap:12px;font-size:.82rem}.photo-contact-link{font-size:.82rem}.photo-contact-actions{gap:10px 16px}}
   </style>
 </head>
 <body>
@@ -83,7 +96,16 @@
         </article>
       </div>
     </section>
-    <section class="contact" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow">Let’s connect</p><h2 id="contact-title">Let’s make<br><span>something good.</span></h2></div><div class="contact-details"><p>Always up for a good conversation, a new creative challenge, or a story worth telling.</p><div class="contact-links"><a href="mailto:lexhartinger@gmail.com">lexhartinger@gmail.com ↗</a><a href="https://www.linkedin.com/in/alexhartinger/" target="_blank" rel="noopener noreferrer">Find me on LinkedIn ↗</a></div></div></section>
+    <section class="photo-contact" id="contact" aria-labelledby="contact-title">
+      <img src="assets/colorado-footer.webp" alt="Alex at a mountain overlook in Colorado" width="2048" height="1063" loading="lazy">
+      <div class="photo-contact-content">
+        <h2 id="contact-title">Let’s connect.</h2>
+        <div class="photo-contact-actions">
+          <a class="photo-contact-button" href="mailto:lexhartinger@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a class="photo-contact-link" href="https://www.linkedin.com/in/alexhartinger/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
   </main>
   <footer class="footer wrap"><a href="index.html" class="wordmark" aria-label="Alex Hart home">alex hart<span class="dot">.</span></a><a href="index.html#work">Back to selected work ↗</a><span>© 2026 Alexandra Hartinger</span></footer>
   <script>
